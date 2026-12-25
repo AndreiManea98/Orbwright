@@ -1,0 +1,446 @@
+{
+ "checked": "2026-12-25T14:28:00.000Z",
+ "patch": "1.0.1 Hotfix 4",
+ "patchDate": "2026-12-24",
+ "sources": [
+  {
+   "name": "Waypost",
+   "url": "https://waypost.gg/poe-2/patch-notes",
+   "ok": true
+  },
+  {
+   "name": "PoE2 Way",
+   "url": "https://www.poe2way.com/patch-notes/1.0.1/en",
+   "ok": true
+  },
+  {
+   "name": "Guides of Exile",
+   "url": "https://guidesofexile.com/poe2/patch-notes-1-0/shadow",
+   "ok": true
+  }
+ ],
+ "guides": {
+  "eclipse": "2026-12-19",
+  "eclipse-2": "2026-12-16",
+  "spin": "2026-12-13",
+  "arrow": "2026-12-16",
+  "spark": "2026-12-13"
+ },
+ "changes": [
+  {
+   "id": "copies",
+   "patch": "1.0.1 Hotfix 3",
+   "date": "2026-12-24",
+   "names": [
+    "Tornado Shot",
+    "Blazing Vortex",
+    "Tempest of the Snowy Peaks"
+   ],
+   "ascendancy": "",
+   "kind": "fix",
+   "title": "Tornadoes can copy chaining projectiles again",
+   "text": "1.0.1 had turned this off by accident. Restart the game to see it.",
+   "numbers": "Affects Tornado Shot, Blazing Vortex and Tempest of the Snowy Peaks.",
+   "sources": [
+    "https://waypost.gg/poe-2/patch-notes"
+   ]
+  },
+  {
+   "id": "soul",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Soul Collector"
+   ],
+   "ascendancy": "Assassin",
+   "kind": "mix",
+   "title": "Soul Collector works differently",
+   "text": "It gives more damage and speed after long killing streaks. The bonuses it gave by mistake are gone. Your streak now stays when you leave an area and come back.",
+   "numbers": "30% increased Damage at 150 kills, Haunts nearby enemies at 200 (was 150), Intimidates on kill at 350 (was 400), 10% increased Movement Speed at 450.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "reaper",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Reaper's Touch"
+   ],
+   "ascendancy": "Assassin",
+   "kind": "up",
+   "title": "Reaper's Touch lasts longer",
+   "text": "Its stacks last 15 seconds, and gaining more refreshes them.",
+   "numbers": "Stack duration 10 to 15 seconds.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "stalk",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Bloodstalker",
+    "First Blood"
+   ],
+   "ascendancy": "Assassin",
+   "kind": "up",
+   "title": "Bloodstalker is more reliable",
+   "text": "It now sets off Death's Dagger even when someone else gets the kill. A long delay before it triggered is fixed.",
+   "numbers": "Also fixed: its heal did not happen twice when on-kill effects did. The two Death's Dagger triggers are now staggered.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "extract",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Shadow Extraction"
+   ],
+   "ascendancy": "",
+   "kind": "up",
+   "title": "Shadow Extraction hits harder",
+   "text": "Its hit from behind deals about a third more damage.",
+   "numbers": "Backstab 147-281% to 197-374% of Attack Damage, gem levels 7 to 20.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "shaper",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Shaper of Storms",
+    "Shaper of Winter"
+   ],
+   "ascendancy": "Stormweaver",
+   "kind": "act",
+   "title": "Pick your ascendancy points again",
+   "text": "Shaper of Storms and Shaper of Winter became one node. If you had either one, you need to choose those points again in the game.",
+   "numbers": "The merged node is called Shaper of Storms.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "contagion",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Contagion"
+   ],
+   "ascendancy": "",
+   "kind": "up",
+   "title": "Contagion spreads poison further",
+   "text": "It now passes Poison to several enemies at once.",
+   "numbers": "Enemies Poison spreads to: 1 to 3-5, gem levels 1 to 20.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "plague",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Herald of Plague"
+   ],
+   "ascendancy": "",
+   "kind": "up",
+   "title": "Herald of Plague spreads further",
+   "text": "A kill now passes Poison to several enemies at once.",
+   "numbers": "Enemies Poison spreads to: 1 to 3-5, gem levels 8 to 20.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "cyclone",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Cyclone"
+   ],
+   "ascendancy": "",
+   "kind": "up",
+   "title": "Cyclone hits harder",
+   "text": "It deals more damage and you can stop spinning sooner.",
+   "numbers": "About 28% more base damage at all levels, with a much shorter minimum channel time.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "world",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Worldcutter"
+   ],
+   "ascendancy": "",
+   "kind": "up",
+   "title": "Worldcutter hits harder",
+   "text": "It deals more damage at every level.",
+   "numbers": "15% more Damage.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "vortex",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Blade Vortex"
+   ],
+   "ascendancy": "",
+   "kind": "up",
+   "title": "Blade Vortex slows you less",
+   "text": "You move faster while using it, and the blades last longer against weaker enemies.",
+   "numbers": "Movement penalty while channelling 70% to 35%.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "cobra",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Cobra Lash"
+   ],
+   "ascendancy": "",
+   "kind": "mix",
+   "title": "Cobra Lash spreads a different poison",
+   "text": "It passes on regular Poison and no longer inflicts the necrotic kind.",
+   "numbers": "When chaining, it goes for enemies without Poison first.",
+   "sources": [
+    "https://waypost.gg/poe-2/patch-notes"
+   ]
+  },
+  {
+   "id": "firetrap",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Fire Trap"
+   ],
+   "ascendancy": "",
+   "kind": "up",
+   "title": "Fire Trap hits harder",
+   "text": "It deals more damage at higher gem levels.",
+   "numbers": "158-398% to 160-449% of Attack Damage, gem levels 5 to 20.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "traps",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "trap",
+    "traps",
+    "Contingency Plan",
+    "Multitrap"
+   ],
+   "ascendancy": "Infiltrator",
+   "kind": "up",
+   "title": "You can place more traps",
+   "text": "Seven traps can be active at once, and throwing several uses one cooldown.",
+   "numbers": "Limit 5 to 7. Contingency Plan and Multitrap +1 to +2 traps. Multitrap damage 30% less to 20% less, and it now takes away one cooldown use.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "bolts",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Fragmentation Rounds",
+    "Ice Shards",
+    "Rapid Shot",
+    "Galvanic Rounds",
+    "Armour Piercing Rounds",
+    "Shockburst Shards"
+   ],
+   "ascendancy": "",
+   "kind": "up",
+   "title": "Crossbow skills cost less mana",
+   "text": "Six crossbow skills are cheaper to use.",
+   "numbers": "Fragmentation Rounds about 10% less, Shockburst Shards 20%, Ice Shards 33%, Rapid Shot 50%, Armour Piercing Rounds 59%, Galvanic Rounds 62%.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "bomb",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Living Bomb"
+   ],
+   "ascendancy": "",
+   "kind": "mix",
+   "title": "Living Bomb has a new quality bonus",
+   "text": "Quality now makes its Ignite stronger.",
+   "numbers": "20% more Flammability Magnitude became 30% more Ignite Magnitude.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "oracle",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Entwined Realities"
+   ],
+   "ascendancy": "Oracle",
+   "kind": "up",
+   "title": "Entwined Realities reaches further",
+   "text": "It lets you take passives in a much larger area.",
+   "numbers": "Radius Medium to Very Large.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "ritual",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Queen's Procession"
+   ],
+   "ascendancy": "Ritualist",
+   "kind": "mix",
+   "title": "Queen's Procession uses your weapon",
+   "text": "Its damage now comes from your weapon, not from unarmed hits.",
+   "numbers": "Radius 3 to 3.5 metres. Inflicts 2 Impales.",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "demon",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Demon Magus"
+   ],
+   "ascendancy": "Infernalist",
+   "kind": "up",
+   "title": "Demon Magus can cast while moving",
+   "text": "It keeps up with you better and no longer gets stuck on distant enemies.",
+   "numbers": "",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "squire",
+   "patch": "1.0.1",
+   "date": "2026-12-23",
+   "names": [
+    "Squire"
+   ],
+   "ascendancy": "Knight",
+   "kind": "up",
+   "title": "Your Squire fights smarter",
+   "text": "It uses its skills more and plain attacks less.",
+   "numbers": "",
+   "sources": [
+    "https://www.poe2way.com/patch-notes/1.0.1/en"
+   ]
+  },
+  {
+   "id": "shroud",
+   "patch": "1.0.0c",
+   "date": "2026-12-17",
+   "names": [
+    "Shroud"
+   ],
+   "ascendancy": "",
+   "kind": "fix",
+   "title": "Shroud can kill enemies again",
+   "text": "A hotfix on December 12 had stopped it from killing or causing ailments. Its kills no longer reset its cooldown.",
+   "numbers": "Damaging ailments work again.",
+   "sources": [
+    "https://waypost.gg/poe-2/patch-notes"
+   ]
+  },
+  {
+   "id": "prey",
+   "patch": "1.0.0c",
+   "date": "2026-12-17",
+   "names": [
+    "Bloodstalker",
+    "First Blood"
+   ],
+   "ascendancy": "Assassin",
+   "kind": "fix",
+   "title": "Bloodstalker picks closer targets",
+   "text": "It no longer chooses very distant enemies when closer ones exist.",
+   "numbers": "",
+   "sources": [
+    "https://guidesofexile.com/poe2/patch-notes-1-0/shadow"
+   ]
+  },
+  {
+   "id": "tshot",
+   "patch": "1.0.0c",
+   "date": "2026-12-17",
+   "names": [
+    "Tornado Shot",
+    "Blazing Vortex",
+    "Tempest of the Snowy Peaks"
+   ],
+   "ascendancy": "",
+   "kind": "down",
+   "title": "Tornadoes no longer copy returning projectiles",
+   "text": "Setups that relied on Returning Projectiles lose those copies.",
+   "numbers": "The copies had already stopped dealing damage on December 14.",
+   "sources": [
+    "https://waypost.gg/poe-2/patch-notes"
+   ]
+  },
+  {
+   "id": "glory",
+   "patch": "1.0.0b",
+   "date": "2026-12-14",
+   "names": [
+    "Dark Fortune"
+   ],
+   "ascendancy": "Assassin",
+   "kind": "fix",
+   "title": "Dark Fortune now charges Eclipse",
+   "text": "The Darkness it gives back now counts as Glory for Eclipse, so Eclipse is ready sooner.",
+   "numbers": "",
+   "sources": [
+    "https://waypost.gg/poe-2/patch-notes"
+   ]
+  },
+  {
+   "id": "slam",
+   "patch": "1.0.0 Hotfix 7",
+   "date": "2026-12-13",
+   "names": [
+    "Gemling Mage"
+   ],
+   "ascendancy": "",
+   "kind": "down",
+   "title": "Gemling Mage's Lightning Slam is much weaker",
+   "text": "Its damage was cut heavily.",
+   "numbers": "75% less damage.",
+   "sources": [
+    "https://waypost.gg/poe-2/patch-notes"
+   ]
+  }
+ ]
+}

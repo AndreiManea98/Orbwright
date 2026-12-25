@@ -1,0 +1,12 @@
+{
+  "patchPages": [
+    { "name": "Waypost", "url": "https://waypost.gg/poe-2/patch-notes" },
+    { "name": "Guides of Exile", "url": "https://guidesofexile.com/poe2/patch-notes-1-0/shadow" }
+  ],
+  "guides": [
+    { "id": "eclipse-2", "url": "https://conquestcapped.com/guides/path-of-exile-2/eclipse-assassin-build/" },
+    { "id": "spin", "url": "https://conquestcapped.com/guides/path-of-exile-2/spin-to-win-monk-build/" },
+    { "id": "arrow", "url": "https://conquestcapped.com/guides/path-of-exile-2/lightning-arrow-deadeye-build/" },
+    { "id": "spark", "url": "https://conquestcapped.com/guides/path-of-exile-2/spark-comet-stormweaver-build/" }
+  ]
+}

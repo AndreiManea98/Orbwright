@@ -1,0 +1,61 @@
+{
+  "name": "orbwright",
+  "productName": "Orbwright",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A companion app for Path of Exile 2",
+  "author": "Andrei",
+  "type": "module",
+  "main": "src/main.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && electron .",
+    "test": "node --test",
+    "dist": "npm run build && electron-builder --publish never"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@fontsource/alegreya-sans": "^6.0.0",
+    "@fontsource/alegreya-sc": "^6.0.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "htmlparser2": "^12.0.0",
+    "preact": "^11.3.0",
+    "zod": "^4.6.7"
+  },
+  "build": {
+    "appId": "app.orbwright.desktop",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**",
+      "src/*.cjs",
+      "package.json"
+    ],
+    "publish": [
+      {
+        "provider": "github",
+        "releaseType": "release"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "app/icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "Orbwright-Setup-${version}.${ext}"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "app/icon.png",
+      "category": "Game"
+    }
+  }
+}
