@@ -11,6 +11,8 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     defaults:
       run:
         working-directory: server
@@ -21,11 +23,15 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: server/package-lock.json
-      - run: npm ci
-      - run: npm run check
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      # Without a key there is nothing to do yet, so the run ends quietly.
+      - if: env.ANTHROPIC_API_KEY == ''
+        run: echo "::notice::Add the ANTHROPIC_API_KEY secret to start the checks."
+      - if: env.ANTHROPIC_API_KEY != ''
+        run: npm ci
+      - if: env.ANTHROPIC_API_KEY != ''
+        run: npm run check
       - name: Save the result
+        if: env.ANTHROPIC_API_KEY != ''
         run: |
           git config user.name "build checker"
           git config user.email "actions@users.noreply.github.com"

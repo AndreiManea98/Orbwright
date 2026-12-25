@@ -4,7 +4,8 @@
   "version": "0.1.0",
   "private": true,
   "description": "A companion app for Path of Exile 2",
-  "author": "Andrei",
+  "author": "Orbwright",
+  "repository": "github:AndreiManea98/Orbwright",
   "type": "module",
   "main": "src/main.cjs",
   "scripts": {
