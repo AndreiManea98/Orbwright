@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-25T14:28:00.000Z",
- "patch": "1.0.1 Hotfix 4",
- "patchDate": "2026-12-24",
+ "checked": "2026-12-26T08:20:08.000Z",
+ "patch": "1.0.1 Hotfix 5",
+ "patchDate": "2026-12-25",
  "sources": [
   {
    "name": "Waypost",
@@ -17,6 +17,11 @@
    "name": "Guides of Exile",
    "url": "https://guidesofexile.com/poe2/patch-notes-1-0/shadow",
    "ok": true
+  },
+  {
+   "name": "Vaal Tools",
+   "url": "https://vaal.tools/patch-notes/",
+   "ok": true
   }
  ],
  "guides": {
@@ -27,6 +32,23 @@
   "spark": "2026-12-13"
  },
  "changes": [
+  {
+   "id": "secrets",
+   "patch": "1.0.1 Hotfix 5",
+   "date": "2026-12-25",
+   "names": [
+    "Secrets of the Ancients"
+   ],
+   "ascendancy": "",
+   "kind": "down",
+   "title": "A Temple passive lost its new effect for now",
+   "text": "Beating the Architect no longer gives an extra Restricted Room placement. The developers plan to turn it back on later.",
+   "numbers": "Secrets of the Ancients, Terraforming Research: the extra placement is disabled for now.",
+   "sources": [
+    "https://vaal.tools/patch-notes/1-0-1-hotfix-5/",
+    "https://pathofexile.gg/1-0-1-hotfix-5"
+   ]
+  },
   {
    "id": "copies",
    "patch": "1.0.1 Hotfix 3",
