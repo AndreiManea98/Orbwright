@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-30T08:19:51.000Z",
- "patch": "1.0.1 Hotfix 7",
- "patchDate": "2026-12-29",
+ "checked": "2026-12-31T08:20:00.000Z",
+ "patch": "1.0.1 Hotfix 8",
+ "patchDate": "2026-12-30",
  "sources": [
   {
    "name": "Waypost",
@@ -32,6 +32,40 @@
   "spark": "2026-12-13"
  },
  "changes": [
+  {
+   "id": "panel",
+   "patch": "1.0.1 Hotfix 8",
+   "date": "2026-12-30",
+   "names": [
+    "Skills panel"
+   ],
+   "ascendancy": "",
+   "kind": "fix",
+   "title": "Disabled skills can be turned back on",
+   "text": "Certain skills could be lost for good if you disabled them in all weapon sets.",
+   "numbers": "Fixes the Skills panel. The notes do not name the skills.",
+   "sources": [
+    "https://vaal.tools/patch-notes/1-0-1-hotfix-8/",
+    "https://pathofexile.gg/1-0-1-hotfix-8"
+   ]
+  },
+  {
+   "id": "dreamer",
+   "patch": "1.0.1 Hotfix 8",
+   "date": "2026-12-30",
+   "names": [
+    "Dreamer's Wrath"
+   ],
+   "ascendancy": "",
+   "kind": "fix",
+   "title": "Dreamer's Wrath works with weapon sets on a controller",
+   "text": "You can assign it to one weapon set again.",
+   "numbers": "Affects players who use a controller.",
+   "sources": [
+    "https://vaal.tools/patch-notes/1-0-1-hotfix-8/",
+    "https://pathofexile.gg/1-0-1-hotfix-8"
+   ]
+  },
   {
    "id": "zalatl",
    "patch": "1.0.1 Hotfix 7",
