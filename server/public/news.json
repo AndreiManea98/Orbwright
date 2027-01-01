@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-31T08:20:00.000Z",
- "patch": "1.0.1 Hotfix 8",
- "patchDate": "2026-12-30",
+ "checked": "2027-01-01T08:20:18.000Z",
+ "patch": "1.0.1 Hotfix 9",
+ "patchDate": "2026-12-31",
  "sources": [
   {
    "name": "Waypost",
@@ -32,6 +32,23 @@
   "spark": "2026-12-13"
  },
  "changes": [
+  {
+   "id": "minionimpale",
+   "patch": "1.0.1 Hotfix 9",
+   "date": "2026-12-31",
+   "names": [
+    "Minions"
+   ],
+   "ascendancy": "",
+   "kind": "fix",
+   "title": "Impales from dead minions can be extracted",
+   "text": "Before, you could fail to extract an Impale if the minion that applied it had died.",
+   "numbers": "Affects Impales applied by minions.",
+   "sources": [
+    "https://vaal.tools/patch-notes/1-0-1-hotfix-9/",
+    "https://pathofexile.gg/1-0-1-hotfix-9"
+   ]
+  },
   {
    "id": "panel",
    "patch": "1.0.1 Hotfix 8",
